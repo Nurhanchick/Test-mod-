@@ -1,1 +1,28 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
 
+[[mods]]
+modId="timecontrol"
+version="1.0.0"
+displayName="Time Control"
+authors="you"
+description='''
+Добавляет команду /tick (rate, freeze, unfreeze, step, query) —
+аналог механики управления скоростью времени, появившейся
+в Minecraft 1.21, портированный на Forge 1.16.5.
+'''
+
+[[dependencies.timecontrol]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.timecontrol]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
